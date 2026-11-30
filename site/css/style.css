@@ -620,3 +620,4 @@ body.is-preloading{overflow:hidden}
 .cart__foot .pay-check{display:none;margin:0 0 12px}
 .cart[data-step="pay"] .cart__foot .pay-check{display:flex}
 .cart[data-step="pay"] .cart__total,.cart[data-step="pay"] .cart__foot .cart__fine{display:none}
+.part--60::after,.platform__stars i.part--60::after{width:40%}
