@@ -20,8 +20,8 @@ GRAB_URL = 'https://food.grab.com/sg/en/restaurant/spring-roll-station-novena-re
 FOODPANDA_URL = 'https://www.foodpanda.sg/restaurant/uqc0/spring-roll-station-novena-uqc0'
 FOODPANDA_REVIEWS = 'https://www.foodpanda.sg/restaurant/uqc0/spring-roll-station-novena-uqc0/reviews'
 
-NOVENA = dict(key='novena', name='Novena', full='Spring Roll Station (Novena)', addr1='275 Thomson Road #01-26', addr2='Novena Regency, Singapore 307645', hours='Open daily, 10:00am to 12:00 midnight', phone='6588019189', disp='8801 9189', q='275+Thomson+Road+%2301-26+Novena+Regency+Singapore+307645', reviews='https://maps.app.goo.gl/sTt1KpUs1vbNK59u8', tag='Original recipes, new neighbourhood', photo='novena-1.jpg')
-SKY = dict(key='skysuites', name='Skysuites at Anson', full='Spring Roll Station (Skysuites at Anson)', addr1='8 Enggor Street #01-01/02', addr2='Skysuites at Anson, Singapore 079718', hours='Open daily, 10:00am to 10:00pm', phone='6580170610', disp='8017 0610', q='8+Enggor+Street+%2301-01+Skysuites+at+Anson+Singapore+079718', reviews='https://maps.app.goo.gl/LiJCAaeC4BiWTcBX6', tag='Casual cafe style dining in Tanjong Pagar', photo='skysuites-1.jpg')
+NOVENA = dict(key='novena', name='Novena', full='Spring Roll Station (Novena)', addr1='275 Thomson Road #01-26', addr2='Novena Regency, Singapore 307645', hours='Open daily, 10:00am to 12:00 midnight', phone='6588019189', disp='8801 9189', q='Spring+Roll+Station+Novena+Regency+275+Thomson+Road+Singapore+307645', reviews='https://maps.app.goo.gl/sTt1KpUs1vbNK59u8', tag='Original recipes, new neighbourhood', photo='novena-1.jpg')
+SKY = dict(key='skysuites', name='Skysuites at Anson', full='Spring Roll Station (Skysuites at Anson)', addr1='8 Enggor Street #01-01/02', addr2='Skysuites at Anson, Singapore 079718', hours='Open daily, 10:00am to 10:00pm', phone='6580170610', disp='8017 0610', q='Spring+Roll+Station+Skysuites+at+Anson+8+Enggor+Street+Singapore+079718', reviews='https://maps.app.goo.gl/LiJCAaeC4BiWTcBX6', tag='Casual cafe style dining in Tanjong Pagar', photo='skysuites-1.jpg')
 
 def head(title, desc, extra=''):
     return f'''<!DOCTYPE html>
